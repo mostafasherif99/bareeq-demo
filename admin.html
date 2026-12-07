@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة التحكم | بريق — عرض تجريبي</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="stylesheet" href="assets/css/admin.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230e7a63'/%3E%3Cpath d='M16 7l2.2 5.6L24 15l-5.8 2.4L16 23l-2.2-5.6L8 15l5.8-2.4z' fill='%23fff'/%3E%3C/svg%3E">
+</head>
+<body class="admin">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.4 6.1L20.5 12l-6.1 2.4L12 20.5 9.6 14.4 3.5 12l6.1-2.9z"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4 4"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v10m0 0l4-4m-4 4l-4-4M5 19h14"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></symbol>
+  <symbol id="i-money" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="18" height="12" rx="3"/><circle cx="12" cy="12" r="2.6"/><path d="M6.5 9.5v5M17.5 9.5v5"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L5 13.5h6L11 21l8-10.5h-6z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 6l-6 6 6 6"/></symbol>
+  <symbol id="i-reset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1113.7 5.6"/><path d="M4 18v-6h6"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c1.2-3.4 3.8-5 7-5s5.8 1.6 7 5"/></symbol>
+  <symbol id="i-inbox" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 13.5l2.5-7A2 2 0 018 5h8a2 2 0 011.9 1.5l2.6 7V18a1 1 0 01-1 1H4.5a1 1 0 01-1-1z"/><path d="M3.5 13.5H9l1 2h4l1-2h5.5"/></symbol>
+</svg>
+
+<!-- ============ LOGIN ============ -->
+<div class="login-wrap" id="loginView">
+  <form class="login-card" id="loginForm">
+    <a class="logo" href="index.html">
+      <span class="logo-mark"><svg class="ico"><use href="#i-sparkle"/></svg></span>
+      <span>بريق<small>BAREQ · HOME CARE</small></span>
+    </a>
+    <h2>لوحة تحكم الطلبات</h2>
+    <p>إدارة الحجوزات، الحالات، والإيرادات في مكان واحد.</p>
+    <div class="demo-creds">
+      <svg class="ico" style="width:16px;height:16px;color:#0e7a63"><use href="#i-bolt"/></svg>
+      <span>دخول تجريبي: <code>admin@bareeq.demo</code> · <code>demo1234</code></span>
+    </div>
+    <div class="field">
+      <label for="loginEmail">البريد</label>
+      <input class="input" id="loginEmail" type="email" value="admin@bareeq.demo" dir="ltr">
+    </div>
+    <div class="field" style="margin-top:12px">
+      <label for="loginPass">كلمة المرور</label>
+      <input class="input" id="loginPass" type="password" value="demo1234" dir="ltr">
+    </div>
+    <div class="err" id="loginErr" style="margin-top:8px">البيانات غير صحيحة — استخدم بيانات الدخول التجريبية.</div>
+    <button class="btn btn-primary btn-block" type="submit" style="margin-top:18px">دخول للوحة التحكم</button>
+    <div class="login-foot"><a href="index.html" class="link-btn">← رجوع للموقع</a></div>
+  </form>
+</div>
+
+<!-- ============ APP ============ -->
+<div id="appView" style="display:none">
+  <header class="admin-header">
+    <div class="wrap">
+      <a class="admin-brand" href="index.html">
+        <span class="logo-mark"><svg class="ico"><use href="#i-sparkle"/></svg></span>
+        بريق <em>لوحة التحكم</em>
+      </a>
+      <div class="tabs">
+        <button class="is-active" data-tab="overview"><svg class="ico" style="width:17px;height:17px"><use href="#i-grid"/></svg> نظرة عامة</button>
+        <button data-tab="orders"><svg class="ico" style="width:17px;height:17px"><use href="#i-list"/></svg> الطلبات <span id="tabCount"></span></button>
+      </div>
+      <div class="admin-user">
+        <a class="link-btn" href="index.html" target="_blank" rel="noopener">عرض الموقع ←</a>
+        <span class="avatar">م.ش</span>
+        <div><b>مصطفى شريف</b><span>مدير العمليات</span></div>
+        <button class="icon-btn" id="logoutBtn" title="خروج"><svg class="ico" style="width:17px;height:17px"><use href="#i-x"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <div class="wrap">
+
+      <!-- OVERVIEW -->
+      <section class="view is-active" id="view-overview">
+        <div class="page-head">
+          <div>
+            <h1>نظرة عامة</h1>
+            <p id="overviewSub">ملخص أداء الطلبات والمواعيد</p>
+          </div>
+          <div style="display:flex;gap:8px">
+            <button class="btn btn-ghost btn-sm" id="resetBtn"><svg class="ico" style="width:16px;height:16px"><use href="#i-reset"/></svg> إعادة تعيين البيانات</button>
+            <button class="btn btn-primary btn-sm" id="refreshBtn">تحديث</button>
+          </div>
+        </div>
+
+        <div class="kpis" id="kpiGrid"></div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <div><h3>الطلبات آخر 7 أيام</h3><span>عدد الحجوزات المسجلة يوميًا</span></div>
+              <span class="eyebrow" style="font-size:11.5px;padding:4px 10px">7 أيام</span>
+            </div>
+            <div class="chart" id="weekChart"></div>
+          </div>
+          <div class="card">
+            <div class="card-head"><div><h3>توزيع الخدمات</h3><span>حصة كل خدمة من الطلبات</span></div></div>
+            <div class="donut-wrap">
+              <div class="donut" id="donut">
+                <div class="donut-center"><div><b id="donutTotal">0</b><span>طلب</span></div></div>
+              </div>
+              <ul class="legend" id="donutLegend"></ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head"><div><h3>أقرب المواعيد</h3><span>الطلبات القادمة غير الملغاة</span></div>
+              <button class="link-btn" data-tab-jump="orders">كل الطلبات ←</button></div>
+            <div class="upcoming" id="upcomingList"></div>
+          </div>
+          <div class="card">
+            <div class="card-head"><div><h3>آخر الطلبات</h3><span>أحدث 5 طلبات مسجلة</span></div></div>
+            <div class="upcoming" id="latestList"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ORDERS -->
+      <section class="view" id="view-orders">
+        <div class="page-head">
+          <div>
+            <h1>الطلبات</h1>
+            <p>كل الحجوزات الواردة من الموقع، مع إمكانية تحديث الحالة ومتابعة التفاصيل.</p>
+          </div>
+          <button class="btn btn-ghost btn-sm" id="exportBtn"><svg class="ico" style="width:16px;height:16px"><use href="#i-download"/></svg> تصدير CSV</button>
+        </div>
+
+        <div class="toolbar">
+          <div class="search-box">
+            <svg class="ico"><use href="#i-search"/></svg>
+            <input class="input" id="searchInput" placeholder="ابحث بالاسم، الرقم، رقم الطلب أو الحي…">
+          </div>
+          <div class="filter-chips" id="statusFilters"></div>
+        </div>
+
+        <div class="table-card">
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>الطلب</th>
+                  <th>العميل</th>
+                  <th>الخدمة</th>
+                  <th>الموعد</th>
+                  <th>الحي</th>
+                  <th>القيمة</th>
+                  <th>الحالة</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody id="ordersBody"></tbody>
+            </table>
+          </div>
+          <div class="empty" id="ordersEmpty" style="display:none">
+            <svg class="ico"><use href="#i-inbox"/></svg>
+            <div>مفيش طلبات مطابقة للفلتر الحالي.</div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<!-- DRAWER -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="drawer-backdrop" data-close-drawer></div>
+  <div class="drawer-panel" role="dialog" aria-modal="true">
+    <div class="drawer-head">
+      <div><h3 id="drawerRef">—</h3><p id="drawerMeta">—</p></div>
+      <button class="icon-btn" data-close-drawer aria-label="إغلاق"><svg class="ico"><use href="#i-x"/></svg></button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+    <div class="drawer-foot">
+      <div class="status-btns" id="drawerStatusBtns"></div>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"><svg class="ico" style="width:18px;height:18px"><use href="#i-check"/></svg><span id="toastText"></span></div>
+
+<script src="assets/js/store.js"></script>
+<script src="assets/js/admin.js"></script>
+</body>
+</html>
